@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Развитие малого и среднего бизнеса в Москве</title>
+  <style>
+    :root {
+      --brand:#004aad;
+      --brand-dark:#00337a;
+      --bg:#f8f9fa;
+      --card:#ffffff;
+      --text:#333;
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; font-family:Arial, sans-serif; background:var(--bg); color:var(--text);
+    }
+    header {
+      background:var(--brand); color:#fff; padding:28px 16px; text-align:center;
+    }
+    header h1 { margin:0 0 8px; font-size:28px; }
+    header p { margin:0; font-size:16px; line-height:1.5; }
+    .container { width:clamp(280px, 92%, 1100px); margin:28px auto; }
+    h2.section-title { text-align:center; margin:0 0 18px; }
+    .grid {
+      display:grid; gap:20px;
+      grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .card {
+      background:var(--card); border-radius:10px; overflow:hidden;
+      box-shadow:0 2px 10px rgba(0,0,0,.08);
+      transition:transform .18s ease;
+    }
+    .card:hover { transform:translateY(-2px); }
+    .card img { width:100%; height:190px; object-fit:cover; display:block; }
+    .card-body { padding:14px 16px 16px; }
+    .card h3 { margin:0 0 8px; font-size:18px; }
+    .meta { font-size:14px; margin:8px 0 0; }
+    .meta b { font-weight:700; }
+    .contact {
+      margin:36px 0 10px; text-align:center;
+      background:#e9f0ff; border:1px solid #d5e2ff; padding:18px; border-radius:10px;
+    }
+    .contact a.btn {
+      display:inline-block; margin:8px 0 6px; text-decoration:none; font-weight:600;
+      background:var(--brand); color:#fff; padding:12px 22px; border-radius:8px;
+      transition:background .2s ease;
+    }
+    .contact a.btn:hover { background:var(--brand-dark); }
+    .email-note { font-size:14px; opacity:.9; }
+    footer {
+      margin-top:28px; background:#eef1f5; padding:16px; text-align:center; font-size:14px;
+    }
+    /* мобильные мелочи */
+    @media (max-width:420px){
+      header h1 { font-size:22px; }
+      header p { font-size:14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Развитие малого и среднего бизнеса в Москве</h1>
+    <p>Как повысить эффективность: привлекаем частные инвестиционные предложения, разбираем кейсы и помогаем реальным московским проектам расти.</p>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">Реальные проекты (пример витрины)</h2>
+
+    <div class="grid">
+      <!-- 1. Кофейня -->
+<img src="https://images.unsplash.com/photo-1504753793650-d4a2b783c15e?auto=format&fit=crop&w=1200&q=80"
+     alt="Кофейня Double B"
+     onerror="this.onerror=null;this.src='https://picsum.photos/seed/coffee/800/400';" loading="lazy">
+          <h3>Кофейня Double B (Москва)</h3>
+          <p>Сеть авторских кофеен. Рассматривают масштабирование: новые точки возле вузов и деловых кварталов.</p>
+          <p class="meta"><b>Цель:</b> открытие 1–2 точек и маркетинг.<br>
+            <b>Необходимая сумма:</b> ~4–7 млн ₽ (поэтапно).</p>
+        </div>
+      </article>
+
+     <!-- 2. Пекарня -->
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80"
+     alt="Пекарня «Хлеб Насущный»"
+     onerror="this.onerror=null;this.src='https://picsum.photos/seed/bakery/800/400';" loading="lazy">
+          <h3>Пекарня «Хлеб Насущный» (Москва)</h3>
+          <p>Формат «пекарня+кафе». Рассматривается расширение ассортимента и улучшение логистики поставок.</p>
+          <p class="meta"><b>Цель:</b> модернизация кухни и IT-учёта.<br>
+            <b>Необходимая сумма:</b> ~2–4 млн ₽.</p>
+        </div>
+      </article>
+
+      <!-- 3. Ресторан «Фарш» -->
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80"
+     alt="Ресторан «Фарш»"
+     onerror="this.onerror=null;this.src='https://picsum.photos/seed/burger/800/400';" loading="lazy">
+          <h3>Ресторан «Фарш» (Москва)</h3>
+          <p>Современный бургер-формат. Рассматривают варианты партнёрства для выхода в новые районы города.</p>
+          <p class="meta"><b>Цель:</b> запуск ещё одной точки и продвижение.<br>
+            <b>Необходимая сумма:</b> ~5–9 млн ₽.</p>
+        </div>
+      </article>
+
+     <!-- 4. Мебельная мастерская -->
+<img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80"
+     alt="Мастерская мебели «Loft Wood»"
+     onerror="this.onerror=null;this.src='https://picsum.photos/seed/wood/800/400';" loading="lazy">
+          <h3>Мастерская мебели «Loft&nbsp;Wood» (Москва)</h3>
+          <p>Производство мебели из массива и металла. Нужны средства на новое оборудование и склад.</p>
+          <p class="meta"><b>Цель:</b> станки ЧПУ и расширение цеха.<br>
+            <b>Необходимая сумма:</b> ~3–6 млн ₽.</p>
+        </div>
+      </article>
+    </div>
+
+    <section class="contact">
+      <h2>Готовы обсудить инвестиции?</h2>
+      <p>Пишите на нашу рабочую почту — <b>рассмотрим каждое предложение</b> и ответим лично.</p>
+      <a class="btn" href="mailto:spli4-09@mail.ru?subject=%D0%9F%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%20%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%86%D0%B8%D1%8F%D0%BC">Написать нам</a>
+      <div class="email-note">Рабочая почта: <a href="mailto:spli4-09@mail.ru">spli4-09@mail.ru</a></div>
+      <div class="email-note">Мы берём <b>5%</b> от сделок по итогам сотрудничества.</div>
+    </section>
+  </main>
+
+  <footer>
+    Участники: Ибрагимов Тимур · Нусхаев Аким · Огнев Павел
+  </footer>
+</body>
+</html>
